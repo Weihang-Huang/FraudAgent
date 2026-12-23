@@ -1,0 +1,60 @@
+{
+ "fingerprint": {
+  "journal_format": 2,
+  "backend": "featherless:Qwen/Qwen3.8-27B",
+  "model": "Qwen/Qwen3.8-27B",
+  "temperature": 0.0,
+  "max_tokens": 700,
+  "hide_score": false,
+  "band_sample_seed": 42,
+  "arms": [
+   "notools",
+   "summary"
+  ],
+  "risk_tools": false,
+  "prompt_hash": "2ecfdcb442359ef8",
+  "config": {
+   "train_end": "2020-01-01",
+   "block_precision": 0.95,
+   "miss_tolerance": 0.02,
+   "band_budget": 0.03,
+   "scorer": "lgbm",
+   "max_steps": 3,
+   "min_grounding": 0.75,
+   "min_supported": 1,
+   "temperature": 0.0,
+   "seed": 7
+  },
+  "tool_names": [
+   "recent_transactions",
+   "velocity",
+   "geo_check",
+   "amount_profile",
+   "merchant_profile"
+  ],
+  "data": {
+   "files": {
+    "fraudTrain.csv": {
+     "size": 351238196,
+     "mtime": 1596637324
+    },
+    "fraudTest.csv": {
+     "size": 150354339,
+     "mtime": 1596637306
+    }
+   },
+   "train_rows": 924850,
+   "val_cal_rows": 185912,
+   "val_thr_rows": 185913,
+   "test_rows": 555719
+  },
+  "band": {
+   "lo": 0.002103049421661409,
+   "hi": 0.8390943606393745,
+   "single_threshold": 0.07216494845360824,
+   "n_cases": 400,
+   "keys_hash": "d25950e2a82ba921"
+  }
+ },
+ "created_at": "2026-10-27T18:31:59.459268+00:00"
+}

@@ -1,0 +1,63 @@
+{
+  "dataset": "cardsim",
+  "fold": 0,
+  "model": "et",
+  "seed": 7,
+  "n_features": 22,
+  "features": [
+    "log_amt",
+    "hour",
+    "dow",
+    "log_city_pop",
+    "dist_home_km",
+    "dt_prev_h",
+    "d_prev_km",
+    "speed_kmh",
+    "c1h",
+    "c6h",
+    "c24h",
+    "c7d",
+    "amt_z",
+    "n_prev",
+    "cat_prev",
+    "category_code",
+    "first_txn",
+    "m_prev",
+    "te_merchant",
+    "te_category",
+    "amt",
+    "city_pop"
+  ],
+  "cats": [
+    "category_code"
+  ],
+  "split": {
+    "train": 516265,
+    "val_cal": 58340,
+    "val_thr": 56722,
+    "test": 388673,
+    "fraud_train": 2880,
+    "fraud_val_thr": 299,
+    "fraud_test": 2127
+  },
+  "val_thr_f1": 0.6583463338533542,
+  "val_thr_threshold": 0.3332720087776982,
+  "wall_seconds": 80.79692673683167,
+  "results": {
+    "et": {
+      "name": "et",
+      "threshold": 0.3332720087776982,
+      "precision": 0.6758832565284179,
+      "recall": 0.6205923836389281,
+      "f1": 0.6470588235294118,
+      "ap": 0.7132334693697143,
+      "flag_rate": 0.00502478947598624,
+      "test_best_f1": 0.6570545829042225,
+      "test_best_threshold": 0.2722069379461724,
+      "tp": 1320,
+      "fp": 633,
+      "n": 388673,
+      "n_fraud": 2127
+    }
+  }
+}

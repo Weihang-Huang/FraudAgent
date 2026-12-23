@@ -1,0 +1,303 @@
+{
+  "test_rows": 555719,
+  "test_frauds": 2145,
+  "results": [
+    {
+      "label": "XGBoost",
+      "val_f1": 0.9701627486437613,
+      "test_f1": 0.938498789346247,
+      "precision": 0.9763224181360202,
+      "recall": 0.9034965034965035,
+      "ap": 0.9786883437397652,
+      "threshold": 0.41922664642333984,
+      "ci95": [
+        0.9269216299320652,
+        0.9488793697487314
+      ],
+      "note": "label-free causal features",
+      "beats_0.9": true
+    },
+    {
+      "label": "LightGBM",
+      "val_f1": 0.9664729548502459,
+      "test_f1": 0.9396735273243435,
+      "precision": 0.9538904899135446,
+      "recall": 0.9258741258741259,
+      "ap": 0.9762768535955616,
+      "threshold": 0.5269513225427206,
+      "ci95": [
+        0.9296553711343007,
+        0.9484342199709997
+      ],
+      "note": "label-free causal features",
+      "beats_0.9": true
+    },
+    {
+      "label": "XGBoost (seed 13)",
+      "val_f1": 0.9720216606498195,
+      "test_f1": 0.9376199616122841,
+      "precision": 0.9658922392486406,
+      "recall": 0.9109557109557109,
+      "ap": 0.978097510205304,
+      "threshold": 0.3488442599773407,
+      "ci95": [
+        0.9261566536158911,
+        0.9472033072688123
+      ],
+      "note": "label-free causal features",
+      "beats_0.9": true
+    },
+    {
+      "label": "XGBoost (seed 21)",
+      "val_f1": 0.9701026327532352,
+      "test_f1": 0.9402071563088513,
+      "precision": 0.9495958155016643,
+      "recall": 0.931002331002331,
+      "ap": 0.978777858755652,
+      "threshold": 0.22090686857700348,
+      "ci95": [
+        0.9292512218066057,
+        0.9493859046066517
+      ],
+      "note": "label-free causal features",
+      "beats_0.9": true
+    },
+    {
+      "label": "LightGBM (seed 13)",
+      "val_f1": 0.9671910112359551,
+      "test_f1": 0.9410646387832698,
+      "precision": 0.9597673291323315,
+      "recall": 0.9230769230769231,
+      "ap": 0.976936003903734,
+      "threshold": 0.6218268210176642,
+      "ci95": [
+        0.9306855066308711,
+        0.9502071616522774
+      ],
+      "note": "label-free causal features",
+      "beats_0.9": true
+    },
+    {
+      "label": "LightGBM (seed 21)",
+      "val_f1": 0.9659192825112107,
+      "test_f1": 0.939804901261004,
+      "precision": 0.9596695821185617,
+      "recall": 0.9207459207459208,
+      "ap": 0.9765025095200205,
+      "threshold": 0.6545425403363287,
+      "ci95": [
+        0.9293524923199853,
+        0.949873491828528
+      ],
+      "note": "label-free causal features",
+      "beats_0.9": true
+    },
+    {
+      "label": "FT-Transformer (30 ep)",
+      "val_f1": 0.907735321528425,
+      "test_f1": 0.8771238611179513,
+      "precision": 0.9295407098121086,
+      "recall": 0.8303030303030303,
+      "ap": 0.9331538359578468,
+      "threshold": 0.9665237069129944,
+      "ci95": [
+        0.85939655844278,
+        0.8926872184280572
+      ],
+      "note": "label-free causal features, category embedding",
+      "beats_0.9": false
+    },
+    {
+      "label": "MLP (15 ep)",
+      "val_f1": 0.8434742220157919,
+      "test_f1": 0.7769066286528865,
+      "precision": 0.7921511627906976,
+      "recall": 0.7622377622377622,
+      "ap": 0.82593198012859,
+      "threshold": 0.7606102824211121,
+      "ci95": [
+        0.7474620405317274,
+        0.8020080629309704
+      ],
+      "note": "label-free causal features, category embedding",
+      "beats_0.9": false
+    },
+    {
+      "label": "CatBoost",
+      "val_f1": 0.9499553172475425,
+      "test_f1": 0.9095149253731343,
+      "precision": 0.9099393373775082,
+      "recall": 0.9090909090909091,
+      "ap": 0.9620403410387741,
+      "threshold": 0.8503348158287397,
+      "ci95": null,
+      "note": "label-free causal features (threshold from quantile grid)",
+      "beats_0.9": true
+    },
+    {
+      "label": "Random forest",
+      "val_f1": 0.900804289544236,
+      "test_f1": 0.8537102473498234,
+      "precision": 0.8628571428571429,
+      "recall": 0.8447552447552448,
+      "ap": 0.9171608827569891,
+      "threshold": 0.15751243337610646,
+      "ci95": null,
+      "note": "label-free causal features (threshold from quantile grid)",
+      "beats_0.9": false
+    },
+    {
+      "label": "Extra trees",
+      "val_f1": 0.8802502234137622,
+      "test_f1": 0.8232547279943965,
+      "precision": 0.8246024321796072,
+      "recall": 0.8219114219114219,
+      "ap": 0.8905223094369712,
+      "threshold": 0.2129641868413121,
+      "ci95": null,
+      "note": "label-free causal features (threshold from quantile grid)",
+      "beats_0.9": false
+    },
+    {
+      "label": "XGBoost",
+      "val_f1": 0.991047448522829,
+      "test_f1": 0.9825553983969827,
+      "precision": 0.9938006676204101,
+      "recall": 0.9715617715617716,
+      "ap": 0.9951737458696117,
+      "threshold": 0.5688397288322449,
+      "ci95": [
+        0.9783658239336813,
+        0.9860746330487384
+      ],
+      "note": "causal + past-label card history",
+      "beats_0.9": true
+    },
+    {
+      "label": "MLP",
+      "val_f1": 0.9806044203879116,
+      "test_f1": 0.9734345351043644,
+      "precision": 0.9908256880733946,
+      "recall": 0.9566433566433566,
+      "ap": 0.9925129427514384,
+      "threshold": 0.8997195363044739,
+      "ci95": [
+        0.9685625645139138,
+        0.9776037748106797
+      ],
+      "note": "causal + past-label card history",
+      "beats_0.9": true
+    },
+    {
+      "label": "FT-Transformer",
+      "val_f1": 0.9645776566757494,
+      "test_f1": 0.9601328903654486,
+      "precision": 0.9777670372160464,
+      "recall": 0.9431235431235431,
+      "ap": 0.989827917338488,
+      "threshold": 0.9566109776496887,
+      "ci95": [
+        0.9548408451600954,
+        0.9655193594848768
+      ],
+      "note": "causal + past-label card history",
+      "beats_0.9": true
+    },
+    {
+      "label": "LightGBM",
+      "val_f1": 0.9643036701860231,
+      "test_f1": 0.9616477272727273,
+      "precision": 0.9897660818713451,
+      "recall": 0.9350828729281768,
+      "ap": 0.9894939501633887,
+      "threshold": 0.91818576221979,
+      "ci95": null,
+      "note": "random 70/30 split, label-free (threshold from quantile grid)",
+      "beats_0.9": true
+    },
+    {
+      "label": "XGBoost",
+      "val_f1": 0.963298139768728,
+      "test_f1": 0.9584664536741214,
+      "precision": 0.9861212563915267,
+      "recall": 0.9323204419889503,
+      "ap": 0.990667472138063,
+      "threshold": 0.5181789636977068,
+      "ci95": null,
+      "note": "random 70/30 split, label-free (threshold from quantile grid)",
+      "beats_0.9": true
+    },
+    {
+      "label": "CatBoost",
+      "val_f1": 0.9421820010055304,
+      "test_f1": 0.9451715599575522,
+      "precision": 0.9688179840464104,
+      "recall": 0.9226519337016574,
+      "ap": 0.9798032978525312,
+      "threshold": 0.9496172493700317,
+      "ci95": null,
+      "note": "random 70/30 split, label-free (threshold from quantile grid)",
+      "beats_0.9": true
+    },
+    {
+      "label": "Random forest",
+      "val_f1": 0.9120160884866767,
+      "test_f1": 0.9063273241428067,
+      "precision": 0.9283128167994207,
+      "recall": 0.8853591160220995,
+      "ap": 0.9528100465489997,
+      "threshold": 0.31565442237548796,
+      "ci95": null,
+      "note": "random 70/30 split, label-free (threshold from quantile grid)",
+      "beats_0.9": true
+    },
+    {
+      "label": "Extra trees",
+      "val_f1": 0.8838612368024132,
+      "test_f1": 0.8769067045051436,
+      "precision": 0.9015317286652079,
+      "recall": 0.8535911602209945,
+      "ap": 0.9351756978207655,
+      "threshold": 0.30848225519867245,
+      "ci95": null,
+      "note": "random 70/30 split, label-free (threshold from quantile grid)",
+      "beats_0.9": false
+    },
+    {
+      "label": "FT-Transformer",
+      "val_f1": null,
+      "test_f1": 0.8987341772151899,
+      "precision": 0.9154727793696275,
+      "recall": 0.8825966850828729,
+      "ap": 0.9540939164085733,
+      "threshold": 0.8929432891460809,
+      "ci95": null,
+      "note": "random 70/30 split, label-free (threshold from quantile grid)",
+      "beats_0.9": false
+    },
+    {
+      "label": "existing pipeline LightGBM",
+      "val_f1": null,
+      "test_f1": 0.7917,
+      "precision": 0.8712,
+      "recall": 0.7254,
+      "ap": 0.8517,
+      "threshold": null,
+      "ci95": null,
+      "note": "pre-existing base features (runs/sparkov_lgbm)",
+      "beats_0.9": false
+    },
+    {
+      "label": "earlier comparison RF",
+      "val_f1": null,
+      "test_f1": 0.9333,
+      "precision": 0.982,
+      "recall": 0.8936,
+      "ap": null,
+      "threshold": null,
+      "ci95": null,
+      "note": "earlier random split, as reported in the paper",
+      "beats_0.9": true
+    }
+  ]
+}

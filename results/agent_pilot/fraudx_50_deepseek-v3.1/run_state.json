@@ -1,0 +1,59 @@
+{
+ "fingerprint": {
+  "journal_format": 2,
+  "backend": "featherless:deepseek-ai/DeepSeek-V3.1",
+  "model": "deepseek-ai/DeepSeek-V3.1",
+  "temperature": 0.0,
+  "max_tokens": 700,
+  "hide_score": false,
+  "band_sample_seed": 42,
+  "arms": [
+   "notools",
+   "summary"
+  ],
+  "risk_tools": false,
+  "prompt_hash": "2ecfdcb442359ef8",
+  "config": {
+   "train_end": "2020-01-01",
+   "block_precision": 0.95,
+   "miss_tolerance": 0.02,
+   "band_budget": 0.03,
+   "scorer": "lgbm",
+   "max_steps": 3,
+   "min_grounding": 0.75,
+   "min_supported": 1,
+   "temperature": 0.0,
+   "seed": 7
+  },
+  "tool_names": [
+   "recent_transactions",
+   "velocity",
+   "geo_check",
+   "amount_profile",
+   "merchant_profile"
+  ],
+  "data": {
+   "files": {
+    "FraudX_SimS.csv": {
+     "size": 148636702,
+     "mtime": 1792637301,
+     "sha256": "8b8e998c2cf99ed730e88f9ab840d3a8bfbcf55023d60e53a3ef57dac84a994f"
+    }
+   },
+   "train_rows": 285032,
+   "val_cal_rows": 72159,
+   "val_thr_rows": 70822,
+   "test_rows": 71979
+  },
+  "band": {
+   "lo": 0.024708789269325803,
+   "hi": 0.6666666666666666,
+   "single_threshold": 0.2,
+   "n_cases": 50,
+   "keys_hash": "6002d1c82e31e577"
+  },
+  "dataset": "fraudx",
+  "fold": 1
+ },
+ "created_at": "2026-10-27T16:53:22.828958+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "dataset": "Sparkov 70/30",
+  "protocol": "formal random split; fit on 90% of train+val, threshold on held-out 10%, test untouched",
+  "featureset": "noleak",
+  "n_features": 63,
+  "split": {
+    "fit": 1167007,
+    "cal": 129668,
+    "test": 277860,
+    "fraud_fit": 6079,
+    "fraud_cal": 676,
+    "fraud_test": 1448
+  },
+  "results": {
+    "lgbm": {
+      "val_f1": 0.9675960813865863,
+      "threshold": 0.7741414316456791,
+      "test_f1": 0.9620520028109627,
+      "precision": 0.9792560801144492,
+      "recall": 0.9454419889502762,
+      "ap": 0.9896374938598811,
+      "tp": 1369,
+      "fp": 29
+    }
+  }
+}

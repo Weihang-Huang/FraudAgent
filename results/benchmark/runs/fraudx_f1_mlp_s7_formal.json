@@ -1,0 +1,73 @@
+{
+  "dataset": "fraudx",
+  "fold": 1,
+  "model": "mlp",
+  "seed": 7,
+  "device": "xpu",
+  "n_num": 24,
+  "n_cat": 7,
+  "cats": [
+    "category_code",
+    "chan_x_cat",
+    "hour_x_chan",
+    "channel_code",
+    "currency_code",
+    "device_code",
+    "high_risk_mcc"
+  ],
+  "num_features": [
+    "log_amt",
+    "hour",
+    "dow",
+    "log_city_pop",
+    "dist_home_km",
+    "dt_prev_h",
+    "d_prev_km",
+    "speed_kmh",
+    "c1h",
+    "c6h",
+    "c24h",
+    "c7d",
+    "amt_z",
+    "n_prev",
+    "cat_prev",
+    "first_txn",
+    "m_prev",
+    "dev_prev",
+    "te_merchant",
+    "te_category",
+    "te_device",
+    "amt",
+    "city_pop",
+    "visit_count"
+  ],
+  "split": {
+    "train": 285032,
+    "val_cal": 72159,
+    "val_thr": 70822,
+    "test": 71979,
+    "fraud_train": 787,
+    "fraud_val_thr": 162,
+    "fraud_test": 237
+  },
+  "best_val_cal_ap": 0.18947249578650227,
+  "val_thr_f1": 0.2684563758389262,
+  "val_thr_threshold": 0.5443071821004987,
+  "results": {
+    "mlp": {
+      "name": "mlp",
+      "threshold": 0.5443071821004987,
+      "precision": 0.2,
+      "recall": 0.32489451476793246,
+      "f1": 0.24758842443729903,
+      "ap": 0.1815561179116379,
+      "flag_rate": 0.005348782283721641,
+      "test_best_f1": 0.2623574144486692,
+      "test_best_threshold": 0.6334520050384445,
+      "tp": 77,
+      "fp": 308,
+      "n": 71979,
+      "n_fraud": 237
+    }
+  }
+}

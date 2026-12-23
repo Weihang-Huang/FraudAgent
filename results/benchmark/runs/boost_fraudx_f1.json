@@ -1,0 +1,78 @@
+{
+  "dataset": "fraudx",
+  "fold": 1,
+  "protocol": "train+val_cal fit; val_thr threshold; test",
+  "features": [
+    "log_amt",
+    "hour",
+    "dow",
+    "log_city_pop",
+    "dist_home_km",
+    "dt_prev_h",
+    "d_prev_km",
+    "speed_kmh",
+    "c1h",
+    "c6h",
+    "c24h",
+    "c7d",
+    "amt_z",
+    "n_prev",
+    "cat_prev",
+    "category_code",
+    "first_txn",
+    "m_prev",
+    "chan_x_cat",
+    "hour_x_chan",
+    "dev_prev",
+    "te_merchant",
+    "te_category",
+    "te_device",
+    "amt",
+    "city_pop",
+    "channel_code",
+    "currency_code",
+    "device_code",
+    "high_risk_mcc",
+    "visit_count"
+  ],
+  "split": {
+    "train": 357191,
+    "val_thr": 70822,
+    "test": 71979
+  },
+  "results": {
+    "lgbm": {
+      "val_f1": 0.6206896551724138,
+      "test_f1": 0.5226666666666666,
+      "precision": 0.7101449275362319,
+      "recall": 0.41350210970464135,
+      "ap": 0.5884862617802266,
+      "oracle_f1": 0.5580357142857143
+    },
+    "xgb": {
+      "val_f1": 0.5800604229607251,
+      "test_f1": 0.5186813186813187,
+      "precision": 0.5412844036697247,
+      "recall": 0.4978902953586498,
+      "ap": 0.5451720742031362,
+      "oracle_f1": 0.5333333333333333
+    },
+    "et": {
+      "val_f1": 0.43537414965986393,
+      "test_f1": 0.37150127226463103,
+      "precision": 0.46794871794871795,
+      "recall": 0.3080168776371308,
+      "ap": 0.3744722797156265,
+      "oracle_f1": 0.4
+    },
+    "ensemble": {
+      "val_f1": 0.5589225589225589,
+      "test_f1": 0.46153846153846156,
+      "precision": 0.6614173228346457,
+      "recall": 0.35443037974683544,
+      "ap": 0.5274189727402036,
+      "oracle_f1": 0.5208333333333334,
+      "threshold": 0.9976419756572815
+    }
+  }
+}

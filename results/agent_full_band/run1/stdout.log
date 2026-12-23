@@ -1,0 +1,69 @@
+dataset=sparkov fold=0 rows train=1102173 val_cal=100864 val_thr=93638 test=277860
+band lo=0.0435 hi=0.5488 single threshold=0.0986 f1 threshold=0.5263 (val F1 0.8824)
+test=277860 fraud=1448 band_cases=1368 band_total=1368
+journal: 0 completed of 1368 band cases
+this launch: 1368 new cases
+submitted 1368 cases to 2 workers
+completed 1368/1368; stop_reason=None
+{
+ "scorer_only": {
+  "precision": 0.635,
+  "recall": 0.9289,
+  "f1": 0.7543,
+  "cost": 31158.8809
+ },
+ "router_only": {
+  "precision": 0.635,
+  "recall": 0.9289,
+  "f1": 0.7543,
+  "cost": 31158.8809
+ },
+ "llm_no_tools": {
+  "precision": 0.8104,
+  "recall": 0.8646,
+  "f1": 0.8366,
+  "cost": 52802.7477
+ },
+ "agent_tools_raw": {
+  "precision": 0.6879,
+  "recall": 0.8584,
+  "f1": 0.7637,
+  "cost": 47556.6578
+ },
+ "agent_tools_verified": {
+  "precision": 0.6881,
+  "recall": 0.8591,
+  "f1": 0.7641,
+  "cost": 47334.7984
+ },
+ "llm_summary": {
+  "precision": 0.6797,
+  "recall": 0.8791,
+  "f1": 0.7666,
+  "cost": 31327.6578
+ },
+ "llm_no_tools_gated": {
+  "precision": 0.7853,
+  "recall": 0.8764,
+  "f1": 0.8283,
+  "cost": 51943.3609
+ },
+ "agent_tools_raw_gated": {
+  "precision": 0.6727,
+  "recall": 0.904,
+  "f1": 0.7714,
+  "cost": 31121.2398
+ },
+ "agent_tools_verified_gated": {
+  "precision": 0.6723,
+  "recall": 0.904,
+  "f1": 0.7711,
+  "cost": 31131.2398
+ },
+ "llm_summary_gated": {
+  "precision": 0.7083,
+  "recall": 0.8923,
+  "f1": 0.7897,
+  "cost": 34760.4801
+ }
+}

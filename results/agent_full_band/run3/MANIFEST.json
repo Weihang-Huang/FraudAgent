@@ -1,0 +1,134 @@
+{
+  "run": "ds41_sparkov_full_r3",
+  "files": {
+    "results.json": {
+      "sha256": "3d6b11e12d2915be8584ec7da4496a468919bd661062761399fd1e58f221d1da",
+      "bytes": 12105
+    },
+    "predictions.jsonl": {
+      "sha256": "282b0aa12f309da241018eee4847b813feb8551d5fb783adf542464d74ae00fd",
+      "bytes": 14561927,
+      "lines": 1368
+    },
+    "llm_cache.jsonl": {
+      "sha256": "6b0aef2da9f3761d5ee38d4faa2f769c38420dd124c7c1f3a17f64791a194282",
+      "bytes": 7224904,
+      "lines": 10157
+    },
+    "traces.jsonl": {
+      "sha256": "23293173803e397830d94fd64dd7a3458230a748ade6705775d8d4eb11aa4f67",
+      "bytes": 5555833,
+      "lines": 1368
+    },
+    "run_state.json": {
+      "sha256": "33a2a52cf9baec8422ceb5e1a4097443fd8b1bd082dc66b89b943b827961c1f6",
+      "bytes": 1334
+    },
+    "audit_sample.csv": {
+      "sha256": "014645c25d116573909ed621b32058c2ef2d45213679d137eb732c8596351a91",
+      "bytes": 150595
+    }
+  },
+  "run_state": {
+    "fingerprint": {
+      "journal_format": 2,
+      "backend": "openai:deepseek-v4.1-flash",
+      "model": "deepseek-v4.1-flash",
+      "temperature": 0.0,
+      "max_tokens": 2500,
+      "hide_score": false,
+      "band_sample_seed": null,
+      "arms": [
+        "tools",
+        "notools",
+        "summary"
+      ],
+      "risk_tools": false,
+      "prompt_hash": "2ecfdcb442359ef8",
+      "config": {
+        "train_end": "2020-01-01",
+        "block_precision": 0.95,
+        "miss_tolerance": 0.02,
+        "band_budget": 0.03,
+        "scorer": "lgbm",
+        "max_steps": 5,
+        "min_grounding": 0.75,
+        "min_supported": 1,
+        "temperature": 0.0,
+        "seed": 7
+      },
+      "tool_names": [
+        "recent_transactions",
+        "velocity",
+        "geo_check",
+        "amount_profile",
+        "merchant_profile"
+      ],
+      "data": {
+        "files": {
+          "sparkov_enriched.parquet": {
+            "size": 402756334,
+            "mtime": 1793152211,
+            "sha256": "b37909f7e57f12b30f22e1fd99e4e4419e1f569dd5bd9aa71d4d36748c8255e3"
+          }
+        },
+        "train_rows": 1102173,
+        "val_cal_rows": 100864,
+        "val_thr_rows": 93638,
+        "test_rows": 277860
+      },
+      "band": {
+        "lo": 0.043478260869565216,
+        "hi": 0.548833690899954,
+        "single_threshold": 0.09859154929577464,
+        "n_cases": 1368,
+        "keys_hash": "dd6580c31333c999"
+      },
+      "sparkov_split": "random"
+    },
+    "created_at": "2026-11-02T09:59:04.708847+00:00"
+  },
+  "results_summary": {
+    "backend": "openai:deepseek-v4.1-flash",
+    "dataset": "sparkov",
+    "test": {
+      "n": 277860,
+      "n_fraud": 1448
+    },
+    "band": {
+      "lo": 0.043478260869565216,
+      "hi": 0.548833690899954,
+      "single_threshold": 0.09859154929577464,
+      "f1_threshold": 0.5263157894736842,
+      "val_f1_at_f1_threshold": 0.8823529411764706,
+      "n_cases": 1368,
+      "n_cases_total": 1368,
+      "share_of_test": 0.004923342690563593,
+      "fraud_in_band": 278
+    },
+    "partial": false,
+    "llm_cache": {
+      "llm_cache_hits": 0,
+      "llm_cache_misses": 10157,
+      "api_calls_billed": 10157,
+      "api_calls_replayed": 0
+    }
+  },
+  "prompt_file": {
+    "sha256": "c474cb7890118d9cc95913ec0b3fa4365930b09fa0fe3cf9b10c629666add9b3",
+    "bytes": 2739
+  },
+  "code_hashes": {
+    "agent.py": "6f0f073d3b09c017c3e6d9e917ed81c0c0a27df5d8e57b534368fc9b67cfc344",
+    "llm.py": "708b8adefe0a872a5bc003928d864a0f21ad500114ec0eb111cf2812e672d0a3",
+    "run_experiment.py": "f087093c32cc80812df531762d8b363a011bf2234ace6bbdcf22c7f20094b4cf",
+    "datasets.py": "d5fa63f7781f21a379075715d3e1a9efa70f5fcb412386f3bc0d4653e0bc3786",
+    "verifier.py": "7623a38504ab230e99bd3598797f85327321148f85f58349da1ffcb6b12addb3",
+    "tools.py": "af09276b0886fab16735ee58419f3bfb51756814141f62c8a25d18927008630c",
+    "cache.py": "031fa54d99c8503bbc19633ce116da85007bbe6fe45234a2a930a1594217626a",
+    "config.py": "d8b40d18e26479191b186036198cc6b7f00d1403db4558e10c3bdb1e244c8a2a",
+    "features.py": "bfa96c8de93fde29b9339dead0f48441b6a922238a7abe4bdcf5caea8bdd0987",
+    "scorer.py": "1a46f0ca7fcc1c2bb868b1dde18b4f72c7e817903ffc06cdcf4c09b443a46dc1",
+    "prepare.py": "0e433abe46878c65665e0133f54d1357d35f4f3f1fc25de1d3affaaa04eb6beb"
+  }
+}

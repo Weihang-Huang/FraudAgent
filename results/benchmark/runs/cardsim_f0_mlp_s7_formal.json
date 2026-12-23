@@ -1,0 +1,64 @@
+{
+  "dataset": "cardsim",
+  "fold": 0,
+  "model": "mlp",
+  "seed": 7,
+  "device": "xpu",
+  "n_num": 21,
+  "n_cat": 1,
+  "cats": [
+    "category_code"
+  ],
+  "num_features": [
+    "log_amt",
+    "hour",
+    "dow",
+    "log_city_pop",
+    "dist_home_km",
+    "dt_prev_h",
+    "d_prev_km",
+    "speed_kmh",
+    "c1h",
+    "c6h",
+    "c24h",
+    "c7d",
+    "amt_z",
+    "n_prev",
+    "cat_prev",
+    "first_txn",
+    "m_prev",
+    "te_merchant",
+    "te_category",
+    "amt",
+    "city_pop"
+  ],
+  "split": {
+    "train": 516265,
+    "val_cal": 58340,
+    "val_thr": 56722,
+    "test": 388673,
+    "fraud_train": 2880,
+    "fraud_val_thr": 299,
+    "fraud_test": 2127
+  },
+  "best_val_cal_ap": 0.7274382610768829,
+  "val_thr_f1": 0.6552262090483619,
+  "val_thr_threshold": 0.8125309719145323,
+  "results": {
+    "mlp": {
+      "name": "mlp",
+      "threshold": 0.8125309719145323,
+      "precision": 0.6191923577941815,
+      "recall": 0.6704278326281147,
+      "f1": 0.6437923250564334,
+      "ap": 0.6950160874478573,
+      "flag_rate": 0.005925289382076964,
+      "test_best_f1": 0.6439767129422301,
+      "test_best_threshold": 0.8086527363210121,
+      "tp": 1426,
+      "fp": 877,
+      "n": 388673,
+      "n_fraud": 2127
+    }
+  }
+}

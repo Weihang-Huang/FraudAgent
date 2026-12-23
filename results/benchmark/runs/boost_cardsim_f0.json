@@ -1,0 +1,69 @@
+{
+  "dataset": "cardsim",
+  "fold": 0,
+  "protocol": "train+val_cal fit; val_thr threshold; test",
+  "features": [
+    "log_amt",
+    "hour",
+    "dow",
+    "log_city_pop",
+    "dist_home_km",
+    "dt_prev_h",
+    "d_prev_km",
+    "speed_kmh",
+    "c1h",
+    "c6h",
+    "c24h",
+    "c7d",
+    "amt_z",
+    "n_prev",
+    "cat_prev",
+    "category_code",
+    "first_txn",
+    "m_prev",
+    "te_merchant",
+    "te_category",
+    "amt",
+    "city_pop"
+  ],
+  "split": {
+    "train": 574605,
+    "val_thr": 56722,
+    "test": 388673
+  },
+  "results": {
+    "lgbm": {
+      "val_f1": 0.7250859106529209,
+      "test_f1": 0.6607636967349197,
+      "precision": 0.8029589778076665,
+      "recall": 0.5613540197461213,
+      "ap": 0.7833948077479711,
+      "oracle_f1": 0.7049965776865161
+    },
+    "xgb": {
+      "val_f1": 0.7266881028938906,
+      "test_f1": 0.7176094890510949,
+      "precision": 0.696942844483828,
+      "recall": 0.7395392571697226,
+      "ap": 0.8060563334289891,
+      "oracle_f1": 0.7215464813205907
+    },
+    "et": {
+      "val_f1": 0.6775244299674267,
+      "test_f1": 0.6386422976501306,
+      "precision": 0.7181444509688785,
+      "recall": 0.5749882463563705,
+      "ap": 0.7222193102983727,
+      "oracle_f1": 0.6681922196796338
+    },
+    "ensemble": {
+      "val_f1": 0.7293729372937293,
+      "test_f1": 0.7115430196729082,
+      "precision": 0.7174952198852772,
+      "recall": 0.7056887635166902,
+      "ap": 0.7981331330385629,
+      "oracle_f1": 0.7202393673861937,
+      "threshold": 0.9942644241505354
+    }
+  }
+}

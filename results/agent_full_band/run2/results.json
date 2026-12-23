@@ -1,0 +1,419 @@
+{
+  "backend": "openai:deepseek-v4.1-flash",
+  "dataset": "sparkov",
+  "cost_prices": {
+    "in_per_1m": null,
+    "out_per_1m": null
+  },
+  "fold": 0,
+  "config": {
+    "train_end": "2020-01-01",
+    "block_precision": 0.95,
+    "miss_tolerance": 0.02,
+    "band_budget": 0.03,
+    "scorer": "lgbm",
+    "cost_false_block": 10.0,
+    "cost_false_challenge": 2.0,
+    "cost_agent_call": 0.05,
+    "max_steps": 5,
+    "min_grounding": 0.75,
+    "min_supported": 1,
+    "temperature": 0.0,
+    "bootstrap_reps": 1000,
+    "seed": 7,
+    "max_agent_cases": 0,
+    "tool_names": [
+      "recent_transactions",
+      "velocity",
+      "geo_check",
+      "amount_profile",
+      "merchant_profile"
+    ]
+  },
+  "band": {
+    "lo": 0.043478260869565216,
+    "hi": 0.548833690899954,
+    "single_threshold": 0.09859154929577464,
+    "f1_threshold": 0.5263157894736842,
+    "val_f1_at_f1_threshold": 0.8823529411764706,
+    "n_cases": 1368,
+    "n_cases_total": 1368,
+    "share_of_test": 0.004923342690563593,
+    "fraud_in_band": 278
+  },
+  "test": {
+    "n": 277860,
+    "n_fraud": 1448
+  },
+  "scorer": {
+    "ap": 0.9188460342834296,
+    "recall_at_p90": 0.8093922651933702,
+    "ece": 0.00019799992369362585
+  },
+  "partial": false,
+  "progress": {
+    "band_total": 1368,
+    "completed": 1368,
+    "remaining": 0,
+    "stop_reason": null,
+    "completed_this_launch": 1368
+  },
+  "systems": {
+    "scorer_only": {
+      "precision": 0.6350330500472143,
+      "recall": 0.9288674033149171,
+      "f1": 0.7543466068424004,
+      "cost": 31158.880859375,
+      "amount_recall": 0.9694801568984985,
+      "flag_rate": 0.007622543727056791,
+      "ap": 0.9188460342834296,
+      "agent_calls": 0,
+      "f1_ci": [
+        0.7367508689347589,
+        0.7714989332027623
+      ],
+      "cost_ci": [
+        22387.281469726564,
+        41164.1140625
+      ],
+      "cost_saving_vs_scorer_only": 0.0,
+      "tokens_in_total": 0,
+      "tokens_out_total": 0,
+      "tokens_per_case": 0.0,
+      "precision_f1_thr": 0.9073929961089494,
+      "recall_f1_thr": 0.8052486187845304,
+      "f1_at_f1_threshold": 0.8532747896084888,
+      "f1_threshold": 0.5263157894736842,
+      "band_f1": 0.4019370460048426,
+      "band_accuracy": 0.4583333333333333
+    },
+    "router_only": {
+      "precision": 0.6350330500472143,
+      "recall": 0.9288674033149171,
+      "f1": 0.7543466068424004,
+      "cost": 31158.880859375,
+      "amount_recall": 0.9694801568984985,
+      "flag_rate": 0.007622543727056791,
+      "ap": 0.9188460342834296,
+      "agent_calls": 0,
+      "f1_ci": [
+        0.7367508689347589,
+        0.7714989332027623
+      ],
+      "cost_ci": [
+        22387.281469726564,
+        41164.1140625
+      ],
+      "cost_saving_vs_scorer_only": 0.0,
+      "tokens_in_total": 0,
+      "tokens_out_total": 0,
+      "tokens_per_case": 0.0,
+      "cost_saving_ci": [
+        -72.60124999999861,
+        -64.15000000000146
+      ],
+      "band_f1": 0.4019370460048426,
+      "band_accuracy": 0.4583333333333333
+    },
+    "llm_no_tools": {
+      "precision": 0.8098637248539909,
+      "recall": 0.861878453038674,
+      "f1": 0.835061893609903,
+      "cost": 54106.99765625,
+      "amount_recall": 0.9310052394866943,
+      "flag_rate": 0.005545958396314691,
+      "ap": 0.9140697519767793,
+      "agent_calls": 1368,
+      "f1_ci": [
+        0.8187467672413793,
+        0.8504800407511316
+      ],
+      "cost_ci": [
+        41531.64400390625,
+        70059.41453124999
+      ],
+      "cost_saving_vs_scorer_only": -22948.116796875,
+      "tokens_in_total": 257297,
+      "tokens_out_total": 498259,
+      "tokens_per_case": 552.3070175438596,
+      "cost_saving_ci": [
+        -33283.318203124996,
+        -13697.512304687501
+      ],
+      "band_f1": 0.459214501510574,
+      "band_accuracy": 0.7383040935672515
+    },
+    "agent_tools_raw": {
+      "precision": 0.6864924958310172,
+      "recall": 0.8529005524861878,
+      "f1": 0.7607021866338158,
+      "cost": 56680.39609375,
+      "amount_recall": 0.9294219017028809,
+      "flag_rate": 0.0064744835528683506,
+      "ap": 0.9028267422400503,
+      "agent_calls": 1368,
+      "f1_ci": [
+        0.743123889299566,
+        0.7793903114176861
+      ],
+      "cost_ci": [
+        44736.090097656255,
+        70437.0109375
+      ],
+      "cost_saving_vs_scorer_only": -25521.515234375,
+      "tokens_in_total": 6444654,
+      "tokens_out_total": 2025806,
+      "tokens_per_case": 6191.856725146199,
+      "cost_saving_ci": [
+        -36261.9396875,
+        -15983.408164062505
+      ],
+      "band_f1": 0.3021739130434783,
+      "band_accuracy": 0.5307017543859649
+    },
+    "agent_tools_verified": {
+      "precision": 0.6868743047830923,
+      "recall": 0.8529005524861878,
+      "f1": 0.7609365372766482,
+      "cost": 56750.39609375,
+      "amount_recall": 0.9294219017028809,
+      "flag_rate": 0.006470884618153027,
+      "ap": 0.9027767992729271,
+      "agent_calls": 1368,
+      "f1_ci": [
+        0.7431927776435979,
+        0.7794126861270824
+      ],
+      "cost_ci": [
+        44820.590097656255,
+        70487.9109375
+      ],
+      "cost_saving_vs_scorer_only": -25591.515234375,
+      "tokens_in_total": 6444654,
+      "tokens_out_total": 2025806,
+      "tokens_per_case": 6191.856725146199,
+      "cost_saving_ci": [
+        -36343.339687499996,
+        -16055.258164062505
+      ],
+      "band_f1": 0.3025027203482046,
+      "band_accuracy": 0.5314327485380117
+    },
+    "llm_summary": {
+      "precision": 0.6798082045817795,
+      "recall": 0.8812154696132597,
+      "f1": 0.7675187969924813,
+      "cost": 31539.710546875,
+      "amount_recall": 0.96125727891922,
+      "flag_rate": 0.006755200460663644,
+      "ap": 0.9058787547205491,
+      "agent_calls": 1368,
+      "f1_ci": [
+        0.7498506076429,
+        0.7869145254591664
+      ],
+      "cost_ci": [
+        22331.245546875,
+        41285.72654296875
+      ],
+      "cost_saving_vs_scorer_only": -380.82968750000146,
+      "tokens_in_total": 406195,
+      "tokens_out_total": 905622,
+      "tokens_per_case": 958.9305555555555,
+      "cost_saving_ci": [
+        -7205.040234375001,
+        5879.5726171874985
+      ],
+      "band_f1": 0.3607214428857715,
+      "band_accuracy": 0.533625730994152
+    },
+    "llm_no_tools_gated": {
+      "precision": 0.7809815950920246,
+      "recall": 0.8791436464088398,
+      "f1": 0.8271604938271604,
+      "cost": 50812.6265625,
+      "amount_recall": 0.9385480880737305,
+      "flag_rate": 0.0058662635859785504,
+      "ap": 0.912386239609021,
+      "agent_calls": 1368,
+      "f1_ci": [
+        0.8121207028265853,
+        0.8427110191165633
+      ],
+      "cost_ci": [
+        38324.7163671875,
+        64815.74617187499
+      ],
+      "cost_saving_vs_scorer_only": -19653.745703125,
+      "tokens_in_total": 257297,
+      "tokens_out_total": 498259,
+      "tokens_per_case": 552.3070175438596,
+      "cost_saving_ci": [
+        -28884.97638671875,
+        -11731.813300781252
+      ],
+      "band_f1": 0.4713715046604528,
+      "band_accuracy": 0.7097953216374269
+    },
+    "agent_tools_raw_gated": {
+      "precision": 0.6726711271230057,
+      "recall": 0.9026243093922652,
+      "f1": 0.7708640519020937,
+      "cost": 30922.81015625,
+      "amount_recall": 0.9680609107017517,
+      "flag_rate": 0.006992730151875045,
+      "ap": 0.9072105026294359,
+      "agent_calls": 1368,
+      "f1_ci": [
+        0.753961424132945,
+        0.7883320881616389
+      ],
+      "cost_ci": [
+        22200.400502929686,
+        40912.699492187494
+      ],
+      "cost_saving_vs_scorer_only": 236.07070312499854,
+      "tokens_in_total": 6444654,
+      "tokens_out_total": 2025806,
+      "tokens_per_case": 6191.856725146199,
+      "cost_saving_ci": [
+        -367.6572167968742,
+        745.8316992187491
+      ],
+      "band_f1": 0.3966165413533835,
+      "band_accuracy": 0.5307017543859649
+    },
+    "agent_tools_verified_gated": {
+      "precision": 0.6719794344473008,
+      "recall": 0.9026243093922652,
+      "f1": 0.770409666961391,
+      "cost": 30958.81015625,
+      "amount_recall": 0.9680609107017517,
+      "flag_rate": 0.006999928021305693,
+      "ap": 0.9070688814897857,
+      "agent_calls": 1368,
+      "f1_ci": [
+        0.7531275017907556,
+        0.7880159267774577
+      ],
+      "cost_ci": [
+        22219.629443359376,
+        40931.1494921875
+      ],
+      "cost_saving_vs_scorer_only": 200.07070312499854,
+      "tokens_in_total": 6444654,
+      "tokens_out_total": 2025806,
+      "tokens_per_case": 6191.856725146199,
+      "cost_saving_ci": [
+        -400.7427246093756,
+        708.6987890625014
+      ],
+      "band_f1": 0.3958724202626641,
+      "band_accuracy": 0.5292397660818714
+    },
+    "llm_summary_gated": {
+      "precision": 0.7047200878155873,
+      "recall": 0.8867403314917127,
+      "f1": 0.7853211009174311,
+      "cost": 36746.09921875,
+      "amount_recall": 0.958854615688324,
+      "flag_rate": 0.006557259051320809,
+      "ap": 0.9083415509569999,
+      "agent_calls": 1368,
+      "f1_ci": [
+        0.7688116203092483,
+        0.8033005611906386
+      ],
+      "cost_ci": [
+        27026.276279296875,
+        47990.44169921875
+      ],
+      "cost_saving_vs_scorer_only": -5587.2183593750015,
+      "tokens_in_total": 406195,
+      "tokens_out_total": 905622,
+      "tokens_per_case": 958.9305555555555,
+      "cost_saving_ci": [
+        -10850.580341796876,
+        -1346.4228906250016
+      ],
+      "band_f1": 0.3987274655355249,
+      "band_accuracy": 0.5855263157894737
+    }
+  },
+  "llm_cache": {
+    "llm_cache_hits": 0,
+    "llm_cache_misses": 10230,
+    "api_calls_billed": 10230,
+    "api_calls_replayed": 0
+  },
+  "agent_diagnostics": {
+    "arm": "tools",
+    "cases": 1368,
+    "schema_ok_rate": 0.9853801169590644,
+    "accept_rate": 0.9627192982456141,
+    "mean_grounding": 0.9610345307713728,
+    "mean_tool_calls": 4.451754385964913,
+    "mean_tokens_in": 4711.004385964912,
+    "mean_tokens_out": 1480.8523391812867,
+    "tokens_in_total": 6444654,
+    "tokens_out_total": 2025806,
+    "tokens_per_case": 6191.856725146199,
+    "tool_usage": {
+      "geo_check": 1312,
+      "amount_profile": 1276,
+      "recent_transactions": 1272,
+      "merchant_profile": 1233,
+      "velocity": 997
+    }
+  },
+  "agent_diagnostics_by_arm": {
+    "tools": {
+      "arm": "tools",
+      "cases": 1368,
+      "schema_ok_rate": 0.9853801169590644,
+      "accept_rate": 0.9627192982456141,
+      "mean_grounding": 0.9610345307713728,
+      "mean_tool_calls": 4.451754385964913,
+      "mean_tokens_in": 4711.004385964912,
+      "mean_tokens_out": 1480.8523391812867,
+      "tokens_in_total": 6444654,
+      "tokens_out_total": 2025806,
+      "tokens_per_case": 6191.856725146199,
+      "tool_usage": {
+        "geo_check": 1312,
+        "amount_profile": 1276,
+        "recent_transactions": 1272,
+        "merchant_profile": 1233,
+        "velocity": 997
+      }
+    },
+    "notools": {
+      "arm": "notools",
+      "cases": 1368,
+      "schema_ok_rate": 1.0,
+      "accept_rate": 0.0,
+      "mean_grounding": 0.0,
+      "mean_tool_calls": 0.0,
+      "mean_tokens_in": 188.08260233918128,
+      "mean_tokens_out": 364.22441520467834,
+      "tokens_in_total": 257297,
+      "tokens_out_total": 498259,
+      "tokens_per_case": 552.3070175438596,
+      "tool_usage": {}
+    },
+    "summary": {
+      "arm": "summary",
+      "cases": 1368,
+      "schema_ok_rate": 1.0,
+      "accept_rate": 0.0,
+      "mean_grounding": 0.0,
+      "mean_tool_calls": 0.0,
+      "mean_tokens_in": 296.92616959064327,
+      "mean_tokens_out": 662.0043859649123,
+      "tokens_in_total": 406195,
+      "tokens_out_total": 905622,
+      "tokens_per_case": 958.9305555555555,
+      "tool_usage": {}
+    }
+  }
+}

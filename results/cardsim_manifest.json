@@ -1,0 +1,25 @@
+{
+ "format": 1,
+ "params": {
+  "seed": 7,
+  "payers": 5000,
+  "days": 540,
+  "start": "2025-01-01",
+  "fraud_rate": 0.005,
+  "fraud_threshold": 0.003,
+  "payer_payee_factor": 2,
+  "grid_size": 200
+ },
+ "files": {
+  "cardsimTrain.csv": {
+   "rows": 631327,
+   "frauds": 3500,
+   "sha256": "bb6cb37826c3cee3413b986f251d01a42bcb976d1b60f7199aaa2d1fd363138e"
+  },
+  "cardsimTest.csv": {
+   "rows": 388673,
+   "frauds": 2127,
+   "sha256": "4b4316576c2c8818afeb070c9aeccbe969383d4c5a2e2c69bd1f09841c9bfe3e"
+  }
+ }
+}
